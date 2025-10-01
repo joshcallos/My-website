@@ -1,0 +1,80 @@
+.Title,header {
+  color: rgb(214, 202, 185);
+  text-align: center;
+  background-color: rgb(2, 0, 0);
+  padding: 5px;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(192, 183, 183);
+}
+.dp {
+  margin-left: 25px;
+}
+audio {
+  margin-left: 40px;
+}
+p {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  margin-left: 200px;
+}
+.container .text {
+  flex: 1;
+  text-align: left;
+  font-weight: lighter;
+  margin-left: 10px
+  
+}
+.container table {
+  border-collapse: collapse;
+  min-width: 200px;
+
+}
+.container th,
+.container td {
+  text-align: center;
+  border: 1px solid black;
+  padding: 30px;
+}
+td {
+  background-color: white;
+}
+.dot {
+  text-align: center; 
+}
+h4 {
+  border: 1px solid black; display: inline-block;
+  border-radius: 2px;
+  background-color: rgb(175, 141, 141);
+  padding: 28px;
+
+}
+.vid {
+  text-align: center;
+  border: 3px solid black;
+  margin-left: 200px;
+}
+.image {
+  border: 3px solid black;
+  margin-left: 100px;
+}
+.side {
+  margin-left: 600px;
+  background-color: rgb(186, 212, 212);
+  display: inline-block;
+  padding: 20px ;
+}
+.container ul {
+  list-style-type: disc;
+}
+.MY {
+  text-align: center;
+}
